@@ -2,4 +2,6 @@
 
 Created by Codex to verify wiki write access.
 
-CRUD probe version: 1
+CRUD probe version: 2
+
+Update operation verified.
